@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Tulip + Lily — soft, natural pinks (tuned for contrast) */
+    --background: 342 30% 98%; /* very pale blush */
+    --foreground: 330 8% 16%; /* soft charcoal */
+
+    --primary: 342 72% 54%; /* tulip — soft rose */
+    --primary-light: 342 72% 96%; /* pale rose for surfaces */
+
+    --accent: 300 60% 62%; /* lily — visible lilac-pink for text */
+    --accent-light: 300 60% 96%; /* pale accent for surfaces */
+
+    --neutral-light: 330 8% 60%; /* subtle, readable muted text */
+    --neutral: 330 8% 36%; /* darker neutral for secondary text */
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground;
+  }
+}
